@@ -188,7 +188,6 @@ class MINLP:
             Q_load = self.obs.load_q / self.baseMVA
             load_ids = np.argwhere(sub_id == self.env.load_to_subid).flatten()
 
-            # TODO ovo se moze preraditi da se a i 1-a zamene jednom promenljivom
             if busbar == 1:
                 Pl_bus = self.m.sum([P_load[load_id] * (1 - self.a_load[load_id]) for load_id in load_ids])
                 Ql_bus = self.m.sum([Q_load[load_id] * (1 - self.a_load[load_id]) for load_id in load_ids])

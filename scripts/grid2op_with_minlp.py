@@ -28,19 +28,13 @@ def main() -> None:
     util_limit_max = 1.0
     util_limit_min = 0.9
     util_limit = util_limit_min
-    # TODO sa util_limit = 0.8 ima nekih upitnih situacija tipa
-    #  Successfully solved MINLP at sub_id=12 minlp_max_util=0.6324
-    #  Solving MINLP, counter=382 max_util=1.03
-    #  gde se stvari ne podudaraju; ove je za istragu; veoma je sumnjivo
 
-    # TODO nesto ne valja:
-    #  model predvidi da je dobro resio i da je max struja mala, kad ono nije
     max_util_list = []
     solving_substation_histogram = {sub_id: 0 for sub_id in range(env.n_sub)}
     solving_substation_histogram[5] = 3
     solving_substation_histogram[7] = 2
     solving_substation_histogram[12] = 1
-    # TODO hocu samo jednu epizodu jer zelim da vidim prezivljavanje
+
     obs = env.reset()
     reward = env.reward_range[0]
     done = False

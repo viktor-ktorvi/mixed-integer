@@ -20,6 +20,8 @@ dependencies = [
     "grid2op>=1.12.1,<2",
     "sympy>=1.14.0,<2",
     "numba>=0.62.1,<0.63",
+    "pyomo>=6.10.0",
+    "idaes-pse>=2.11.0",
 ]
 
 [dependency-groups]
